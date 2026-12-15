@@ -39,7 +39,7 @@ jobs:
                 tags: ${{env.Docker_User}}/${{env.Application_Name}}:${{env.Image_Tag}}
             - name: Run container
               run:
-                docker run -d -p 5000:5000 --name srikumarapp ${{env.Docker_User}}:${{env.Application_Name}}/${{env.Image_Tag}} 
+                docker run -d -p 5000:5000 --name srikumarapp ${{env.Docker_User}}/${{env.Application_Name}}:${{env.Image_Tag}} 
             - name: To push it to docker hub
               run:
                 echo "sample app new"             
