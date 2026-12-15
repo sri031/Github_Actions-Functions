@@ -34,7 +34,7 @@ jobs:
             - name: To build and push image
               uses: docker/build-push-action@v7
               with:
-                context: /app
+                context: . 
                 push: false
                 tags: ${{env.Docker_User}}/${{env.Application_Name}}:${{env.Image_Tag}}
             - name: Run container
