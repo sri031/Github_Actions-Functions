@@ -53,7 +53,10 @@ jobs:
             - name: Collect Logs 
               if: ${{ failure()}}
               run: 
-                docker logs srikumarapp    
+                docker logs srikumarapp 
+            - name: adding new jon 
+              run:
+                echo "New Job"       
                             
 
 
