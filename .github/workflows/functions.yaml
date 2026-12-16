@@ -45,6 +45,10 @@ jobs:
                 sleep 5
                 curl http://localhost:5000
                 curl http://localhost:5000/healthy
+            - name: Push Docker image to hub 
+              if: ${{ success()}} 
+              run:
+                docker push $Docker_User/$Application_Name:$Image_Tag   
                             
 
 
