@@ -48,7 +48,12 @@ jobs:
             - name: Push Docker image to hub 
               if: ${{ success()}} 
               run:
-                docker push $Docker_User/$Application_Name:$Image_Tag   
+                docker push $Docker_User/$Application_Name:$Image_Tag  
+                
+            - name: Collect Logs 
+              if: ${{ always()}}
+              run: 
+                docker logs srikumarapp    
                             
 
 
