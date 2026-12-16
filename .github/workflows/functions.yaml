@@ -51,7 +51,7 @@ jobs:
                 docker push $Docker_User/$Application_Name:$Image_Tag  
                 
             - name: Collect Logs 
-              if: ${{ always()}}
+              if: ${{ failure()}}
               run: 
                 docker logs srikumarapp    
                             
